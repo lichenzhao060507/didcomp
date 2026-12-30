@@ -1,0 +1,12 @@
+v 3
+d didcomp: Repeated cross-section DID with compositional changes
+d Author: Chenzhao Li, Zhejiang University of Technology
+d Contact: lichenzhao@zjut.edu.cn
+d Requires: Stata 16.0
+d Distribution-Date: 20261230
+d License: MIT
+f didcomp.ado
+f didcomp.sthlp
+f didcompgt.ado
+f didcompgt.sthlp
+f didcomp_example.do

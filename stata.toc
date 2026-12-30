@@ -1,0 +1,3 @@
+v 3
+d Stata packages by Chenzhao Li
+p didcomp Repeated cross-section DID with compositional changes
