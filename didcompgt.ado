@@ -1,4 +1,4 @@
-*! didcompgt 1.0.0 30dec2026
+*! didcompgt 1.0.0 30dec2026 Chenzhao Li and Weihao Chi
 * Copyright (c) 2026 Chenzhao Li. MIT License.
 program define didcompgt, rclass sortpreserve
     version 16.0

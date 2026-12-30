@@ -40,6 +40,7 @@
 
 {pstd}Sant’Anna, P. H. C. and Q. Xu (2026). Difference-in-Differences with compositional changes. Journal of Econometrics 253, 106147. https://psantanna.com/files/DiD_CC.pdf{p_end}
 
-{title:Author}
+{title:Authors}
 
 {pstd}Chenzhao Li, Zhejiang University of Technology, {browse "mailto:lichenzhao@zjut.edu.cn":lichenzhao@zjut.edu.cn}{p_end}
+{pstd}Weihao Chi, Zhejiang University of Technology{p_end}

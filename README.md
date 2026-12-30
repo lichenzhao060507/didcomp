@@ -2,7 +2,7 @@
 
 Estimates stationary and composition-adjusted effects in repeated cross-sections. The companion command didcompgt aggregates staggered effects by event time.
 
-Stata 16.0 or later. All runtime commands use official Stata and Mata. Chenzhao Li, Zhejiang University of Technology, lichenzhao@zjut.edu.cn. MIT license.
+Stata 16.0 or later. Official Stata and Mata only. Authors: Chenzhao Li (lichenzhao@zjut.edu.cn) and Weihao Chi, Zhejiang University of Technology. MIT license (Copyright (c) 2026 Chenzhao Li).
 
 ## Installation
 
